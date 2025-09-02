@@ -1,0 +1,90 @@
+body{
+    background-color: #060d18;
+}
+
+.navbar{
+    display: flex;
+    padding: 30px 10px;
+    background-color: #000823;
+    justify-content: center;
+    margin: auto;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 60px;
+}
+
+nav ul li a{
+    color: white;
+}
+
+
+
+
+
+label{
+    display:block;
+    font-weight:600; 
+    margin-bottom:.2rem;
+}
+
+.label-nome{
+    color: aliceblue;
+}
+
+.label-email{
+    color: aliceblue;
+}
+
+.label-mensagem{
+    color: aliceblue;
+}
+
+
+
+input[type="text"], input[type="email"], textarea{
+    width:50%; 
+    padding:.7rem .8rem; 
+    border-radius:.6rem; 
+    border:1px solid #d6c7a1; 
+    background:#fff;
+}
+
+textarea{ 
+    min-height:140px; 
+    resize:vertical;
+}
+
+button{
+    border:0; 
+    background:var(--primary); 
+    color:#fff;
+    padding:.7rem 1rem; 
+    border-radius:.6rem; 
+    cursor:pointer;
+}
+
+button:hover{
+    filter:brightness(.95);
+}
+
+.fale_comigo{
+    text-align: center;
+    color: #fff;
+}
+
+
+
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;  
+}

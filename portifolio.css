@@ -1,0 +1,47 @@
+body{
+    background-color: #060d18;
+}
+
+.navbar{
+    display: flex;
+    padding: 30px 10px;
+    background-color: #000823;
+    justify-content: center;
+    margin: auto;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 60px;
+}
+
+nav ul li a{
+    color: white;
+}
+
+.title_geral{
+    text-align: center;
+    color: white
+}
+
+.bd{
+    color: white;
+}
+
+.lpa{
+    color: white;
+}
+
+
+
+footer {
+    background-color: #333;
+    color: white;
+    background-color: #060d18;
+    text-align: center;
+    padding: 1px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;  
+}

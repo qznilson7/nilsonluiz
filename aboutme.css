@@ -1,0 +1,57 @@
+/*APRESENTION*/
+body{
+    background-color: #060d18;
+}
+
+.navbar{
+    display: flex;
+    padding: 30px 10px;
+    background-color: #000823;
+    justify-content: center;
+    margin: auto;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 60px;
+}
+
+nav ul li a{
+    color: white;
+}
+
+.title1{
+    text-align: center;
+    color: aliceblue;
+}
+
+.apresentation{
+    display: flex;
+
+}
+
+.sub_apresentation{
+    color: aliceblue;
+    display: flex;
+}
+
+.you{
+    width: 230px;
+    margin-right: 10px;
+}
+
+.you1{
+    width: 230px;
+    margin-left: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;  
+}
